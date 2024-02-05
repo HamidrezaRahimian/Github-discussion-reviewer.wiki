@@ -5,7 +5,7 @@
 Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 
 
-# Sie können die Syntax und Semantik von Python (10)
+ Sie können die Syntax und Semantik von Python (10)
 
 
  Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)

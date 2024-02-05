@@ -1,6 +1,6 @@
 # Welcome to the Github-discussion-reviewer wiki! 👋 
 
-Our grading criteria are presented below
+Our grading criteria are presented below. On the next page you will find the completed grading criteria
 
 
 

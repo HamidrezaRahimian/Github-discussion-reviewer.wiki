@@ -4,11 +4,11 @@ Our grading criteria are presented below
 
 
 
-## # Grading Criteria Programmieren T3INF1004
+##  Grading Criteria Programmieren T3INF1004
 In jedem Unterbereich werden die Punkte (gerne auch Links ins GIT) erklärt, wie das LO erreicht worden ist.
 Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gruppenprojekt.
 
-## ## FACHKOMPETENZ (40 Punkte)
+##  FACHKOMPETENZ (40 Punkte)
 
 # Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 <!-- Siehe Kenntnisse in prozeduraler Programmierung: zutreffendes wählen und beweisen-->
@@ -26,7 +26,7 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 
 
 
-## ## METHODENKOMPETENZ (10 Punkte)
+##  METHODENKOMPETENZ (10 Punkte)
 
 # Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
 <!-- Beweise anbringen für Nutzen folgender Tools (können links, screenshots und screnncasts sein) -->
@@ -39,7 +39,7 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 
 
 
-## ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
+## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
 # Die Studierenden können ihre Software erläutern und begründen. (5)
 <!-- Jeder in der Gruppe: You have helped someone else and taught something to a fellow student (get a support message from one person) -->
@@ -53,7 +53,7 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 
 
 
-## ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
+## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
 # Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
 <!-- Which parts of your project are you proud of and why (describe, analyse, link) -->
@@ -61,23 +61,23 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 
 
 
-## ## Kenntnisse in prozeduraler Programmierung:
+##  Kenntnisse in prozeduraler Programmierung:
 
-# - Algorithmenbeschreibung
+ - Algorithmenbeschreibung
 
-# - Datentypen
+ - Datentypen
 
-# - E/A-Operationen und Dateiverarbeitung
+ - E/A-Operationen und Dateiverarbeitung
 
-# - Operatoren
+ - Operatoren
 
-# - Kontrollstrukturen
+ - Kontrollstrukturen
 
-# - Funktionen
+ - Funktionen
 
-# - Stringverarbeitung
+ - Stringverarbeitung
 
-# - Strukturierte Datentypen
+ - Strukturierte Datentypen
 
 
 

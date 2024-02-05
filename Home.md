@@ -26,6 +26,10 @@ Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 
 
 
+
+
+
+
 ##  METHODENKOMPETENZ (10 Punkte)
 
  Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
@@ -36,6 +40,9 @@ Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 <!-- VSC -->
 <!-- Copilot -->
 <!-- other -->
+
+
+
 
 
 
@@ -53,6 +60,9 @@ Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 
 
 
+
+
+
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
  Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
@@ -64,19 +74,12 @@ Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 ##  Kenntnisse in prozeduraler Programmierung:
 
  - Algorithmenbeschreibung
-
  - Datentypen
-
  - E/A-Operationen und Dateiverarbeitung
-
  - Operatoren
-
  - Kontrollstrukturen
-
  - Funktionen
-
  - Stringverarbeitung
-
  - Strukturierte Datentypen
 
 

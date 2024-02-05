@@ -10,18 +10,18 @@ Alle Kriterien betreffen nur die Projektarbeit. Beweismaterial kommt aus dem Gru
 
 ##  FACHKOMPETENZ (40 Punkte)
 
-# Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
+Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 <!-- Siehe Kenntnisse in prozeduraler Programmierung: zutreffendes wählen und beweisen-->
 
 # Sie können die Syntax und Semantik von Python (10)
 <!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
 
 
-# Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
+ Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
 <!-- Anhand von commits zeigen, wie jeder im Projekt einen Beitrag geleistet hat -->
 
 
-# Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
+ Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
 <!-- Eine Stelle aus dem Projekt wählen auf die sie besonders stolz sind und begründen -->
 
 

@@ -3,6 +3,7 @@
 ##  FACHKOMPETENZ (40 Punkte)
 
 **Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)**
+
 Haben die folgenden Punkte der prozedutalen Programmierung verwendet: 
 * [Funktionen](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test4.py)  um es übersichtlicher zu machen 
 * Stringverarbeitung, da die Daten die verarbeiten werden Text sind 

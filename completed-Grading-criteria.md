@@ -2,7 +2,7 @@
 
 ##  FACHKOMPETENZ (40 Punkte)
 
-Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
+**Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)**
 Haben die folgenden Punkte der prozedutalen Programmierung verwendet: 
 * [Funktionen](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test4.py)  um es übersichtlicher zu machen 
 * Stringverarbeitung, da die Daten die verarbeiten werden Text sind 
@@ -16,14 +16,14 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
 
 
- Sie können die Syntax und Semantik von Python (10)
+** Sie können die Syntax und Semantik von Python (10)**
 
 
- Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
+** Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)**
 
 Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandteile gecoded. Am Ende und beim einfügen von jeder weiteren Funktion haben wir das Programm getestet. Erst wenn es funktioniert hat haben wir weitere Funktionen hinzugefügt. > verschiedene Test.py dateien zeigen unserern Fortschritt wobei [test7.py](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/test7.py) die aktuellste Version ist.
 
- Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
+ **Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)**
 
 
 
@@ -43,13 +43,13 @@ Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandte
 
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
- Die Studierenden können ihre Software erläutern und begründen. (5)
+ **Die Studierenden können ihre Software erläutern und begründen. (5)**
 
 
- Sie können existierenden Code analysieren und beurteilen. (5)
+ **Sie können existierenden Code analysieren und beurteilen. (5)**
 
 
- Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
+ **Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)**
 
 * Wir haben gelernt wie man [zugriff](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test.py) auf die GitHub Repository bekommt. das sogar auf 2 unterschiedliche Arten, da die 2, für unseren Zweck besser geeignet ist
 * Wir haben gelernt wie man Python und HTML/CSS zusammenbringt, um die Website zu starten
@@ -58,7 +58,7 @@ Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandte
 
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
- Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
+ **Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)**
 
 * Unsere [Problemstellung](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/README.md) hatte mit den GitHUb-Discussions zu tun, denn oftmals hatte man verschiedene Rechtschreibfehler drinnen oder Formatfehler bei der einbindung für code > Dafür haben wir eine Website gebaut, die uns den auf Rechtschreibung korrigierten Text ausgibt und uns code/möglichen code zeigt, damit wir schauen können, ob dass wirklich code ist oder nicht.
 

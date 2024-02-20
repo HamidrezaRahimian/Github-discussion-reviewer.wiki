@@ -44,7 +44,7 @@ Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandte
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
  **Die Studierenden können ihre Software erläutern und begründen. (5)**
-haben beim Vortrag einzelne Codebestandteile erläutert und auch in den [Discussions](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/discussions/3) sind ein  paar Dinge erläutert.
+* Wir haben beim Vortrag einzelne Codebestandteile erläutert und auch in den [Discussions](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/discussions/3) sind ein  paar Dinge erläutert.
 
 
  **Sie können existierenden Code analysieren und beurteilen. (5)**

@@ -63,7 +63,8 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
 * Wir haben gelernt wie man [zugriff](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test.py) auf die GitHub Repository bekommt. das sogar auf 2 unterschiedliche Arten, da die 2, für unseren Zweck besser geeignet ist
 * Wir haben gelernt wie man Python und HTML/CSS zusammenbringt, um die Website zu starten
-
+* Wir haben verschiedene Bibliotheken passend zu unserem Code eingebunden
+* Wir haben vsCode und Jupiter Notebook verwendet. Beides sind Entwicklungsumgebungen (Integrated Development Environments, IDEs). Beide können miteinander aggieren
 
 
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)

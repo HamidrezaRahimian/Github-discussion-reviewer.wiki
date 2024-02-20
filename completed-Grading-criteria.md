@@ -22,13 +22,12 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 `if start_index != -1 and end_index != -1:`
 `github_username = request.form['username']`
 `repository_name = request.form['repository']`
-      
-
+* Auch E/A-Operatoren haben wir, die auf der Website eingegeben werden müssen, um zum GitHub-repository zu kommen und die entsprechende diskussion auszuwerten.       
 
 **Sie können die Syntax und Semantik von Python (10)**
 * Können wir beides
-* Syntax z.B: Einrückung, Kommentare, die einzelnen Anweisungen pro Zeile. Zuweisung von Variablen
-* Semantik z.B.:datentypen wie Liste. Kontrollstrukturen, Schleifen. Funktionen, Bibliotheken   
+* Syntax z.B: Einrückung, Kommentare, die einzelnen Anweisungen pro Zeile, Zuweisung von Variablen
+* Semantik z.B.: Datentypen wie Liste, Kontrollstrukturen, Schleifen, Funktionen, Bibliotheken   
 
 **Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)**
 
@@ -44,7 +43,7 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
 
 ##  METHODENKOMPETENZ (10 Punkte)
-
+**Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)**
  
 
 

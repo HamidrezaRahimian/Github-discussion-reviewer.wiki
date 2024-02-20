@@ -6,7 +6,7 @@
 
 Haben die folgenden Punkte der prozedutalen Programmierung verwendet: 
 * [Funktionen](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test4.py)  um es übersichtlicher zu machen 
-* Stringverarbeitung, da die Daten die verarbeiten werden Text sind 
+* Stringverarbeitung, da die Daten die verarbeiten werden Text sind. > Bei der Spelling kontrolle wird zum Beispiel im String gesucht und Fehler ersetzt 
 * verschiedene Datentypen und Variablen wie:
 
 `max_hinweis_länge=12`
@@ -16,6 +16,14 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 `data = response.json()`
 
 * Wir haben eigentlich in jeder Datei [if](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/test7.py), [else](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/nomark_search_github_discussion_gql.py) , [elif](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/search_github_discussion_gql_code.py) Kontrilstrukturen verwendet um die logische Struktur umzusetzen. Auch Schleifen haben wir verwenden: [for](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/nomark_code_extraction_function.py), [for2](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/text_search_function.py)  
+* verschiedene Operatoren, meistens bei  Abfragen mit if/else  und Zuweisungen
+`if request.method == 'POST':`
+`__name__ == '__main__':`
+`if start_index != -1 and end_index != -1:`
+`github_username = request.form['username']`
+`repository_name = request.form['repository']`
+      
+
 
 **Sie können die Syntax und Semantik von Python (10)**
 

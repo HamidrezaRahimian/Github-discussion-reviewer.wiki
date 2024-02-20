@@ -60,7 +60,7 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
  Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
 
-* Unsere Problemstellung hatte mit den GitHUb-Discussions zu tun, denn oftmals hatte man verschiedene Rechtschreibfehler drinnen oder Formatfehler bei der einbindung für code > Dafür haben wir eine Website gebaut, die uns den auf Rechtschreibung korrigierten Text ausgibt und uns code/möglichen code zeigt, damit wir schauen können, ob dass wirklich code ist oder nicht.
+* Unsere [Problemstellung](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/README.md) hatte mit den GitHUb-Discussions zu tun, denn oftmals hatte man verschiedene Rechtschreibfehler drinnen oder Formatfehler bei der einbindung für code > Dafür haben wir eine Website gebaut, die uns den auf Rechtschreibung korrigierten Text ausgibt und uns code/möglichen code zeigt, damit wir schauen können, ob dass wirklich code ist oder nicht.
 
 
 

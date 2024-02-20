@@ -44,10 +44,11 @@ Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandte
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
  **Die Studierenden können ihre Software erläutern und begründen. (5)**
+haben beim Vortrag einzelne Codebestandteile erläutert und auch in den [Discussions](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/discussions/3) sind ein  paar Dinge erläutert.
 
 
  **Sie können existierenden Code analysieren und beurteilen. (5)**
-
+* Wir hatten zum Beispiel ein Problem bei der Spelling-Funktion durch das das laden der Website mit den Ausgaben fast 1 Minute gedauert hat. Nach analyse das Codes ist aufgefallen, das Spelling jedes Wort einzeln durchgeht und deswegen so lange braucht. > Abändern des Codes hat das Problem gelöst.
 
  **Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)**
 

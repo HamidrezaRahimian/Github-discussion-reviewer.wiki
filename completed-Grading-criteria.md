@@ -22,7 +22,7 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 `if start_index != -1 and end_index != -1:`
 `github_username = request.form['username']`
 `repository_name = request.form['repository']`
-* Auch E/A-Operatoren haben wir, die auf der Website eingegeben werden müssen, um zum GitHub-repository zu kommen und die entsprechende diskussion auszuwerten.       
+* Auch E/A-Operatoren haben wir, die auf der Website eingegeben werden müssen, um zum GitHub-repository zu kommen und die entsprechende Diskussion auszuwerten.  Anschließend werden die Auswertung ausgegeben.
 
 **Sie können die Syntax und Semantik von Python (10)**
 * Können wir beides

@@ -51,7 +51,7 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
  Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
 
-* Wir haben gelernt wie man zugriff auf die GitHub Repository bekommt.
+* Wir haben gelernt wie man [zugriff](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test.py) auf die GitHub Repository bekommt. das sogar auf 2 unterschiedliche Arten, da die 2, für unseren Zweck besser geeignet ist
 * Wir haben gelernt wie man Python und HTML/CSS zusammenbringt, um die Website zu starten
 
 

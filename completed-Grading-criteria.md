@@ -26,7 +26,9 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
 
 **Sie können die Syntax und Semantik von Python (10)**
-
+* Können wir beides
+* Syntax z.B: Einrückung, Kommentare, die einzelnen Anweisungen pro Zeile. Zuweisung von Variablen
+* Semantik z.B.:datentypen wie Liste. Kontrollstrukturen, Schleifen. Funktionen, Bibliotheken   
 
 **Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)**
 

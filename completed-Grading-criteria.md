@@ -3,6 +3,17 @@
 ##  FACHKOMPETENZ (40 Punkte)
 
 Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
+Haben die folgenden Punkte der prozedutalen Programmierung verwendet: 
+* [Funktionen](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/Test4.py)  um es übersichtlicher zu machen 
+* Stringverarbeitung, da die Daten die verarbeiten werden Text sind 
+* verschiedene Datentypen und Variablen wie:
+
+`max_hinweis_länge=12`
+`aktuelles_format = None`
+`eindeutige_codehinweise = []`
+`corrected_text = spell(text)`
+`data = response.json()`
+
 
 
  Sie können die Syntax und Semantik von Python (10)
@@ -39,15 +50,17 @@ Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 
 
  Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
-* We learned how to get acces to GitHUb via the GitHub API
 
+* Wir haben gelernt wie man zugriff auf die GitHub Repository bekommt.
+* Wir haben gelernt wie man Python und HTML/CSS zusammenbringt, um die Website zu starten
 
 
 
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
  Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
-* We had a problem with the interface between python and html
+
+* Unsere Problemstellung hatte mit den GitHUb-Discussions zu tun, denn oftmals hatte man verschiedene Rechtschreibfehler drinnen oder Formatfehler bei der einbindung für code > Dafür haben wir eine Website gebaut, die uns den auf Rechtschreibung korrigierten Text ausgibt und uns code/möglichen code zeigt, damit wir schauen können, ob dass wirklich code ist oder nicht.
 
 
 

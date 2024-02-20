@@ -35,7 +35,17 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
  **Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)**
 
-
+* verscheiden Datenstrukturen haben wir verwendet
+* Datenstrukturen sind zum Beispiel Liste, Tupel, Dictionary, Array, Set
+`content = file_data['content']`
+`variables = {`
+        `"owner": username,`
+        `"repo": repository,`
+        `"discussionNumber": discussion_number`
+    `}`
+`discussion_data = data.get('data', {}).get('repository', {}).get('discussion', {})`
+`discussion_title = discussion_data.get('title', '')`
+`discussion_body = discussion_data.get('body', '')`
 
 
 

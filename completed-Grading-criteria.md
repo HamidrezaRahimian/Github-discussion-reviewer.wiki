@@ -1,7 +1,7 @@
 
 
 ##  FACHKOMPETENZ (40 Punkte)
-![Commits Pic](https://imgur.com/bDnqR0v)
+
 **Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)**
 
 Haben die folgenden Punkte der prozedutalen Programmierung verwendet: 
@@ -46,6 +46,7 @@ ________
 * Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandteile gecoded. Am Ende und beim einfügen von jeder weiteren Funktion haben wir das Programm getestet. Erst wenn es funktioniert hat haben wir weitere Funktionen hinzugefügt. > verschiedene Test.py dateien zeigen unserern 
 Fortschritt wobei [test7.py](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/test7.py) die aktuellste Version ist.
 
+![Commits Pic](https://imgur.com/a/FF8fJO5)
 ________
 
  **Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)**

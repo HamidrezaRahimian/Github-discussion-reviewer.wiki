@@ -46,7 +46,7 @@ ________
 * Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandteile gecoded. Am Ende und beim einfügen von jeder weiteren Funktion haben wir das Programm getestet. Erst wenn es funktioniert hat haben wir weitere Funktionen hinzugefügt. > verschiedene Test.py dateien zeigen unserern 
 Fortschritt wobei [test7.py](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/test7.py) die aktuellste Version ist.
 
-![Commits Pic](https://imgur.com/a/FF8fJO5)
+![Git use](https://imgur.com/a/nuRxk1C)
 ________
 
  **Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)**

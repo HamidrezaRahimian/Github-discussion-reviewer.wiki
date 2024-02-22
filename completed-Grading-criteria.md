@@ -76,6 +76,7 @@ ________
 * Da beide miteinander agieren können, haben wir in vsCode den code geschrieben und getestet und dann hochgeladen in GitHub, um so auch unabhängig voneinander gleichzeitig an dem Projekt zu arbeiten.
 * Wir haben auch die Git API verwendet.
 
+* ![Git use](https://ibb.co/y0MYczy)
 
 
 

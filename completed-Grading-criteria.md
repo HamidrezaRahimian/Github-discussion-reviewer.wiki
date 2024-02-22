@@ -67,7 +67,7 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 **Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)**
  
 * Wir haben die beiden Entwicklungsumgebungen vsCode und Jupiter Notebook(GitHub) verwendet, um unser Programm zu verwirklichen
-* Da beide miteinander agieren können, haben wir in vsCode den code geschrieben und getestet und dann hochgeladen in GitHub.
+* Da beide miteinander agieren können, haben wir in vsCode den code geschrieben und getestet und dann hochgeladen in GitHub, um so auch unabhängig voneinander göeichzeitig an dem Projekt zu arbeiten.
 
 
 

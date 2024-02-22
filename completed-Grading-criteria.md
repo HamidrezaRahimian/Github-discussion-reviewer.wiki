@@ -1,7 +1,7 @@
 
 
 ##  FACHKOMPETENZ (40 Punkte)
-
+![Commits Pic](https://imgur.com/bDnqR0v)
 **Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)**
 
 Haben die folgenden Punkte der prozedutalen Programmierung verwendet: 
@@ -34,15 +34,19 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 
 * Auch E/A-Operatoren haben wir, die auf der Website eingegeben werden müssen, um zum GitHub-repository zu kommen und die entsprechende Diskussion auszuwerten.  Anschließend werden die Auswertung ausgegeben.
 
+________
 **Sie können die Syntax und Semantik von Python (10)**
 * Können wir beides
 * Syntax z.B: Einrückung, Kommentare, die einzelnen Anweisungen pro Zeile, Zuweisung von Variablen
 * Semantik z.B.: Datentypen wie Liste, Kontrollstrukturen, Schleifen, Funktionen, Bibliotheken   
 * Beispiel 
-
+________
 **Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)**
 
-* Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandteile gecoded. Am Ende und beim einfügen von jeder weiteren Funktion haben wir das Programm getestet. Erst wenn es funktioniert hat haben wir weitere Funktionen hinzugefügt. > verschiedene Test.py dateien zeigen unserern Fortschritt wobei [test7.py](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/test7.py) die aktuellste Version ist.
+* Wir haben unser Projekt selbstständig entworfen und die verschiedenen Bestandteile gecoded. Am Ende und beim einfügen von jeder weiteren Funktion haben wir das Programm getestet. Erst wenn es funktioniert hat haben wir weitere Funktionen hinzugefügt. > verschiedene Test.py dateien zeigen unserern 
+Fortschritt wobei [test7.py](https://github.com/HamidrezaRahimian/Github-discussion-reviewer/blob/main/notebooks/test7.py) die aktuellste Version ist.
+
+________
 
  **Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)**
 

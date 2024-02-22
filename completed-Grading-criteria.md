@@ -38,6 +38,7 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 * Können wir beides
 * Syntax z.B: Einrückung, Kommentare, die einzelnen Anweisungen pro Zeile, Zuweisung von Variablen
 * Semantik z.B.: Datentypen wie Liste, Kontrollstrukturen, Schleifen, Funktionen, Bibliotheken   
+* Beispiel 
 
 **Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)**
 
@@ -67,7 +68,9 @@ Haben die folgenden Punkte der prozedutalen Programmierung verwendet:
 **Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)**
  
 * Wir haben die beiden Entwicklungsumgebungen vsCode und Jupiter Notebook(GitHub) verwendet, um unser Programm zu verwirklichen
-* Da beide miteinander agieren können, haben wir in vsCode den code geschrieben und getestet und dann hochgeladen in GitHub, um so auch unabhängig voneinander göeichzeitig an dem Projekt zu arbeiten.
+* Da beide miteinander agieren können, haben wir in vsCode den code geschrieben und getestet und dann hochgeladen in GitHub, um so auch unabhängig voneinander gleichzeitig an dem Projekt zu arbeiten.
+* Wir haben auch die Git API verwendet.
+
 
 
 
